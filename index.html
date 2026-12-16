@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Phan Anh Tuấn — Marketing &amp; Brand Builder</title>
+<meta name="description" content="Phan Anh Tuấn — xây dựng và vận hành marketing cho hệ thống Rowena Tattoo: 7+ chi nhánh tại Việt Nam và Malaysia, 300tr ngân sách ads/tháng, team 10 người. Lặp lại công thức với Độ Tattoo.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#ffffff;
+  --bg-2:#f6f4f0;
+  --bg-3:#efece6;
+  --line:rgba(22,21,26,.10);
+  --line-2:rgba(22,21,26,.19);
+  --text:#16151a;
+  --mute:#6d6962;
+  --gold:#a06f17;
+  --gold-2:#c08c2a;
+  --gold-soft:rgba(160,111,23,.09);
+  --sans:'Be Vietnam Pro',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --serif:'Lora',Georgia,serif;
+  --maxw:1140px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg);color:var(--text);font-family:var(--sans);
+  font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;
+  overflow-x:hidden;-webkit-tap-highlight-color:rgba(160,111,23,.12);
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  background:rgba(255,255,255,.82);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+nav.scrolled{border-bottom-color:var(--line);background:rgba(255,255,255,.95)}
+.nav-in{max-width:var(--maxw);margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:-.01em;min-width:0}
+.brand img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:1px solid var(--line-2);flex-shrink:0}
+.brand span{font-size:15px;line-height:1.25}
+.brand small{display:block;font-size:11px;color:var(--mute);font-weight:400;letter-spacing:.06em;text-transform:uppercase}
+.nav-links{display:flex;gap:24px;font-size:14px;color:var(--mute)}
+.nav-links a{transition:color .2s}
+.nav-links a:hover{color:var(--text)}
+@media(max-width:960px){.nav-links{display:none}}
+
+/* hero */
+.hero{position:relative;padding:142px 0 84px;overflow:hidden}
+.hero::after{content:'';position:absolute;top:-240px;right:-200px;width:760px;height:760px;border-radius:50%;
+  background:radial-gradient(circle,rgba(160,111,23,.085) 0%,transparent 64%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;position:relative;z-index:2}
+@media(max-width:900px){.hero{padding:118px 0 60px}.hero-grid{grid-template-columns:1fr;gap:38px}}
+
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--gold);margin-bottom:20px;font-weight:700}
+.eyebrow::before{content:'';width:26px;height:1px;background:var(--gold);opacity:.55}
+
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.15rem,6vw,4.1rem);
+  line-height:1.08;letter-spacing:-.025em;margin-bottom:20px}
+h1 em{font-style:italic;color:var(--gold)}
+
+.hero-sub{font-size:clamp(.97rem,1.9vw,1.08rem);color:#4b4740;max-width:37em;margin-bottom:13px}
+.hero-sub strong{color:var(--text);font-weight:600}
+.hero-meta{font-size:13.5px;color:var(--mute);margin:24px 0 0;padding-top:20px;border-top:1px solid var(--line)}
+
+.why{background:var(--bg-2);border:1px solid var(--line);border-left:3px solid var(--gold);
+  border-radius:12px;padding:18px 22px;margin:24px 0 0;font-size:15px;color:#4b4740;line-height:1.62}
+.why b{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:7px}
+.why strong{color:var(--text);font-weight:600}
+
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:15px 26px;border-radius:999px;
+  font-size:15px;font-weight:600;transition:all .22s;border:1px solid transparent}
+.btn-p{background:var(--gold);color:#fff}
+.btn-p:hover{background:#8d6113;transform:translateY(-2px)}
+.btn-s{border-color:var(--line-2);color:var(--text);background:#fff}
+.btn-s:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+
+.portrait{position:relative;justify-self:center;width:100%;max-width:352px}
+.portrait-frame{position:relative;border-radius:200px 200px 18px 18px;overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 30px 60px -28px rgba(22,21,26,.42)}
+.portrait-frame img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 42%}
+.portrait-tag{position:absolute;bottom:-15px;left:50%;transform:translateX(-50%);
+  background:#fff;border:1px solid var(--line-2);border-radius:999px;padding:9px 20px;
+  font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:700;white-space:nowrap;
+  box-shadow:0 6px 18px -8px rgba(22,21,26,.3)}
+
+/* stats */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-2)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:36px 22px;text-align:center;border-right:1px solid var(--line)}
+.stat:last-child{border-right:none}
+.stat-n{font-family:var(--serif);font-size:clamp(1.75rem,4.2vw,2.7rem);font-weight:700;line-height:1;color:var(--gold);letter-spacing:-.02em}
+.stat-l{font-size:12.5px;color:var(--mute);margin-top:10px;line-height:1.45}
+@media(max-width:760px){
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .stat{padding:24px 12px;border-bottom:1px solid var(--line)}
+  .stat:nth-child(2n){border-right:none}
+  .stat:nth-child(n+3){border-bottom:none}
+  .stat-l{font-size:11.8px;margin-top:8px}
+}
+
+/* sections */
+section{padding:88px 0;position:relative;z-index:2}
+.alt{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{margin-bottom:46px;max-width:42em}
+.sec-num{font-size:11.5px;letter-spacing:.2em;color:var(--gold);font-weight:700;margin-bottom:12px}
+h2{font-family:var(--serif);font-size:clamp(1.6rem,3.8vw,2.45rem);font-weight:700;letter-spacing:-.02em;line-height:1.18;margin-bottom:14px}
+.sec-head p{color:var(--mute);font-size:15.5px}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:54px;align-items:start}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:34px}}
+.id-card{background:var(--bg-2);border:1px solid var(--line);border-radius:18px;padding:28px}
+.alt .id-card{background:#fff}
+.id-row{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.3px}
+.id-row:last-child{border-bottom:none}
+.id-row span:first-child{color:var(--mute);flex-shrink:0}
+.id-row span:last-child{text-align:right;font-weight:600}
+.badge{display:inline-block;background:var(--gold-soft);color:var(--gold);border-radius:6px;padding:2px 9px;font-size:12.5px;font-weight:700}
+.about-body p{color:#4b4740;margin-bottom:17px;font-size:15.5px}
+.about-body p:last-child{margin-bottom:0}
+.about-body strong{color:var(--text);font-weight:600}
+.pull{border-left:3px solid var(--gold);padding:4px 0 4px 20px;margin:26px 0;
+  font-family:var(--serif);font-style:italic;font-size:17.5px;color:var(--text);line-height:1.5}
+
+/* skills */
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:900px){.skill-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.skill-grid{grid-template-columns:1fr;gap:14px}}
+.skill{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;
+  transition:border-color .25s,transform .25s,box-shadow .25s}
+.skill:hover{border-color:var(--line-2);transform:translateY(-4px);box-shadow:0 18px 34px -24px rgba(22,21,26,.4)}
+.skill-ico{width:42px;height:42px;border-radius:11px;background:var(--gold-soft);color:var(--gold);
+  display:grid;place-items:center;font-size:19px;margin-bottom:15px}
+.skill h3{font-size:16.5px;font-weight:700;margin-bottom:9px;letter-spacing:-.01em}
+.skill p{font-size:14.2px;color:var(--mute);line-height:1.62}
+.skill ul{list-style:none;margin-top:13px;display:flex;flex-wrap:wrap;gap:6px}
+.skill li{font-size:11.8px;color:#5d594f;border:1px solid var(--line);border-radius:5px;padding:3px 8px;background:var(--bg-2)}
+
+/* timeline */
+.tl{position:relative;padding-left:30px}
+.tl::before{content:'';position:absolute;left:5px;top:8px;bottom:8px;width:1px;background:var(--line-2)}
+.tl-item{position:relative;padding-bottom:38px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:'';position:absolute;left:-30px;top:7px;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:2px solid var(--gold)}
+.tl-year{font-size:12.5px;letter-spacing:.12em;color:var(--gold);font-weight:700;margin-bottom:6px}
+.tl-item h3{font-size:17.5px;font-weight:700;margin-bottom:8px;line-height:1.3}
+.tl-item p{font-size:14.8px;color:var(--mute);max-width:52em}
+
+/* projects */
+.proj{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start;
+  padding:26px 0;border-bottom:1px solid var(--line)}
+.proj:first-of-type{border-top:1px solid var(--line)}
+.proj-mark{width:50px;height:50px;border-radius:13px;background:#fff;border:1px solid var(--line);
+  display:grid;place-items:center;font-family:var(--serif);font-weight:700;color:var(--gold);font-size:17px}
+.proj h3{font-size:18px;font-weight:700;margin-bottom:6px;letter-spacing:-.01em;line-height:1.3}
+.proj p{font-size:14.4px;color:var(--mute);line-height:1.6;max-width:54em}
+.proj-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{font-size:12.8px;border:1px solid var(--line-2);border-radius:999px;padding:8px 15px;
+  color:#4b4740;transition:all .2s;white-space:nowrap;background:#fff}
+.chip:hover{border-color:var(--gold);color:var(--gold);background:var(--gold-soft)}
+@media(max-width:700px){
+  .proj{grid-template-columns:auto 1fr;gap:14px;padding:22px 0}
+  .proj-mark{width:40px;height:40px;font-size:15px;border-radius:11px}
+}
+
+/* repeat / proof */
+.rp-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:stretch}
+@media(max-width:900px){.rp-grid{grid-template-columns:1fr;gap:12px}}
+.rp-card{background:var(--bg-2);border:1px solid var(--line);border-radius:18px;padding:28px 26px;display:flex;flex-direction:column}
+.rp-card.now{background:#fff;border-color:rgba(160,111,23,.42);box-shadow:0 18px 40px -26px rgba(160,111,23,.55)}
+.rp-tag{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:700;margin-bottom:8px}
+.rp-card.now .rp-tag{color:var(--gold)}
+.rp-card h3{font-family:var(--serif);font-size:21px;font-weight:700;letter-spacing:-.02em;margin-bottom:4px}
+.rp-when{font-size:13px;color:var(--mute);margin-bottom:18px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.rp-list{list-style:none;display:flex;flex-direction:column;gap:11px}
+.rp-list li{font-size:14.3px;color:#4b4740;display:flex;gap:10px;line-height:1.52}
+.rp-list li::before{content:'—';color:var(--gold);flex-shrink:0}
+.rp-arrow{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;padding:0 4px}
+.rp-arrow span{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;white-space:nowrap}
+.rp-arrow i{font-style:normal;font-size:22px;color:var(--gold)}
+@media(max-width:900px){.rp-arrow{flex-direction:row;padding:6px 0}.rp-arrow i{transform:rotate(90deg)}}
+.rp-foot{margin-top:26px;padding-top:24px;border-top:1px solid var(--line)}
+.rp-foot h4{font-size:15px;font-weight:700;margin-bottom:14px;line-height:1.45}
+.rp-chips{display:flex;flex-wrap:wrap;gap:9px}
+.rp-chips span{font-size:13px;color:#4b4740;border:1px solid var(--line-2);border-radius:999px;padding:8px 15px;background:#fff}
+
+/* channels */
+.ch-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media(max-width:860px){.ch-grid{grid-template-columns:1fr;gap:14px}}
+.ch{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 26px}
+.ch.span{grid-column:1/-1}
+.ch.span .ch-list{display:grid;grid-template-columns:1fr 1fr;column-gap:30px}
+@media(max-width:860px){.ch.span .ch-list{grid-template-columns:1fr}}
+.ch-head{display:flex;align-items:center;gap:10px;margin-bottom:5px}
+.ch-head h3{font-size:15.5px;font-weight:700;letter-spacing:-.01em}
+.ch-dot{width:8px;height:8px;border-radius:50%;background:var(--gold);flex-shrink:0}
+.ch-note{font-size:13px;color:var(--mute);margin-bottom:14px;line-height:1.5}
+.ch-list{list-style:none;display:flex;flex-direction:column}
+.ch-list li{border-top:1px solid var(--line)}
+.ch-list a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;
+  font-size:14.2px;font-weight:500;transition:color .2s,padding .2s}
+.ch-list a:hover{color:var(--gold);padding-left:5px}
+.ch-list .num{font-size:12.2px;color:var(--mute);flex-shrink:0;font-variant-numeric:tabular-nums;font-weight:400}
+.ch-list a:hover .num{color:var(--gold)}
+
+/* ai */
+.ai{background:var(--bg-2);border:1px solid var(--line);border-radius:22px;padding:44px}
+.ai-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin-top:26px}
+@media(max-width:760px){.ai-grid{grid-template-columns:1fr}}
+.ai-item{display:flex;gap:13px;align-items:flex-start;padding:15px 17px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.ai-item b{color:var(--gold);font-size:14.5px;font-weight:700;flex-shrink:0;font-family:var(--serif)}
+.ai-item p{font-size:14px;color:#4b4740;line-height:1.55}
+
+footer{padding:32px 0;border-top:1px solid var(--line);background:var(--bg)}
+.foot-in{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+.foot-zalo{color:var(--gold);font-weight:600;transition:opacity .2s}
+.foot-zalo:hover{opacity:.72}
+
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* ---------- mobile ---------- */
+@media(max-width:620px){
+  body{font-size:15.5px}
+  .wrap{padding:0 18px}
+  .nav-in{padding:10px 18px}
+  .brand img{width:32px;height:32px}
+  .brand span{font-size:14px}
+  .brand small{font-size:10px}
+
+  .hero{padding:100px 0 48px}
+  h1{font-size:clamp(1.95rem,8.2vw,2.7rem);line-height:1.14;margin-bottom:16px}
+  .hero-sub{margin-bottom:11px}
+  .why{padding:16px 18px;font-size:14.5px;margin-top:20px}
+  .hero-meta{margin:20px 0 0;padding-top:16px;font-size:13px}
+  .cta-row{flex-direction:column;gap:9px;margin-top:20px}
+  .btn{width:100%;padding:16px 22px}
+  .portrait{max-width:268px}
+  .portrait-frame{border-radius:150px 150px 16px 16px}
+
+  section{padding:56px 0}
+  .sec-head{margin-bottom:30px}
+  .sec-head p{font-size:14.8px}
+  h2{line-height:1.22}
+
+  .id-card{padding:22px}
+  .id-row{font-size:13.8px;padding:11px 0}
+  .about-body p{font-size:15px;margin-bottom:15px}
+  .pull{font-size:16.5px;margin:22px 0;padding-left:16px}
+
+  .skill{padding:22px}
+  .tl{padding-left:26px}
+  .tl::before{left:4px}
+  .tl-item{padding-bottom:30px}
+  .tl-item::before{left:-26px;width:10px;height:10px}
+  .tl-item h3{font-size:16.5px}
+  .tl-item p{font-size:14.3px}
+
+  .proj h3{font-size:17px}
+  .proj p{font-size:14px}
+  .proj-links{gap:7px;margin-top:12px}
+  .chip{font-size:12.3px;padding:8px 13px}
+
+  .rp-card{padding:22px 20px}
+  .rp-card h3{font-size:19px}
+  .rp-list li{font-size:13.9px}
+  .rp-foot h4{font-size:14.5px}
+  .rp-chips span{font-size:12.4px;padding:8px 13px}
+
+  .ch{padding:20px}
+  .ch-list a{padding:14px 0;font-size:13.9px}
+  .ch-list .num{font-size:11.6px}
+
+  .ai{padding:26px 20px;border-radius:18px}
+  .ai-grid{margin-top:20px}
+
+  .foot-in{flex-direction:column;align-items:flex-start;gap:4px;font-size:12.5px}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="nav-in">
+    <a href="#top" class="brand">
+      <img src="avatar-face.jpg" alt="Phan Anh Tuấn">
+      <span>Phan Anh Tuấn<small>Marketing &amp; Brand</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#about">Giới thiệu</a>
+      <a href="#skills">Năng lực</a>
+      <a href="#journey">Hành trình</a>
+      <a href="#work">Dự án</a>
+      <a href="#proof">Kiểm chứng</a>
+      <a href="#channels">Dẫn chứng</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Marketing &amp; Brand Builder</div>
+      <h1>Xây thương hiệu từ <em>con số 0</em> thành hệ thống 7+ chi nhánh.</h1>
+      <p class="hero-sub">
+        Tôi là <strong>Phan Anh Tuấn</strong>, phụ trách marketing cho hệ thống
+        <strong>Rowena Tattoo</strong> — chuỗi tiệm xăm có mặt tại TP.HCM, Hà Nội, Đắk Lắk,
+        Bình Dương và Kuala Lumpur (Malaysia).
+      </p>
+      <p class="hero-sub">
+        Công việc của tôi trải từ vận hành ngân sách quảng cáo, xây kịch bản chốt sale,
+        dựng kênh TikTok, điều hành đội ngũ, cho tới đưa AI vào quy trình vận hành hằng ngày.
+      </p>
+      <p class="hero-sub">
+        Và đó không phải một lần ăn may: tôi lặp lại đúng công thức đó với <strong>Độ Tattoo</strong> —
+        thương hiệu thứ hai, tách hẳn khỏi Rowena, mở cửa tháng 9/2026 và đã có doanh thu ổn định.
+      </p>
+      <div class="why">
+        <b>Vì sao tôi tìm cơ hội mới</b>
+        Ba năm qua tôi chỉ chứng minh được một điều: cách làm này <strong>đúng với ngành tattoo</strong>.
+        Tôi muốn bước sang một ngành dịch vụ khác để biết bộ tư duy đó là công thức chung cho
+        mọi ngành dịch vụ, hay chỉ là thứ hợp với một ngành duy nhất. Câu trả lời đó chỉ có
+        khi làm thật ở môi trường mới — và đó là lý do tôi ở đây.
+      </div>
+      <p class="hero-meta">Kỹ sư Máy tính · Tốt nghiệp loại Giỏi 2022 · TP.HCM · Quê Hà Tĩnh</p>
+      <div class="cta-row">
+        <a href="#channels" class="btn btn-p">Xem dẫn chứng thực tế →</a>
+        <a href="https://zalo.me/0868268142" target="_blank" rel="noopener" class="btn btn-s">Zalo 0868 268 142</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="portrait-frame">
+        <img src="avatar.jpg" alt="Phan Anh Tuấn">
+      </div>
+      <div class="portrait-tag">Phan Anh Tuấn · 1999</div>
+    </div>
+  </div>
+</header>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat rv"><div class="stat-n">7+</div><div class="stat-l">chi nhánh trong &amp; ngoài nước<br>xây dựng từ 2024</div></div>
+      <div class="stat rv"><div class="stat-n">110K+</div><div class="stat-l">người theo dõi trên hệ thống<br>fanpage Rowena</div></div>
+      <div class="stat rv"><div class="stat-n">300tr</div><div class="stat-l">ngân sách quảng cáo<br>vận hành mỗi tháng</div></div>
+      <div class="stat rv"><div class="stat-n">10</div><div class="stat-l">nhân sự trực tiếp<br>điều hành &amp; đào tạo</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-num">01 — GIỚI THIỆU</div>
+      <h2>Dân kỹ thuật làm marketing</h2>
+      <p>Tư duy hệ thống của một kỹ sư, đặt vào một ngành rất cảm tính: tattoo.</p>
+    </div>
+    <div class="about-grid">
+      <div class="id-card rv">
+        <div class="id-row"><span>Họ tên</span><span>Phan Anh Tuấn</span></div>
+        <div class="id-row"><span>Ngày sinh</span><span>20/04/1999</span></div>
+        <div class="id-row"><span>Quê quán</span><span>Hà Tĩnh</span></div>
+        <div class="id-row"><span>Hiện ở</span><span>TP. Hồ Chí Minh</span></div>
+        <div class="id-row"><span>Chuyên ngành</span><span>Kỹ thuật Máy tính</span></div>
+        <div class="id-row"><span>Tốt nghiệp</span><span>2022 · <span class="badge">Loại Giỏi</span></span></div>
+        <div class="id-row"><span>Lĩnh vực</span><span>Marketing &amp; Truyền thông</span></div>
+        <div class="id-row"><span>Vị trí hướng tới</span><span>Marketing Manager / Growth</span></div>
+      </div>
+      <div class="about-body rv">
+        <p>
+          Tôi học <strong>Kỹ thuật Máy tính</strong>, tốt nghiệp loại Giỏi năm 2022. Cái nền kỹ thuật đó
+          không mất đi khi tôi chuyển sang marketing — nó trở thành cách tôi làm việc: mọi thứ đều phải
+          đo được, lặp lại được và tối ưu được.
+        </p>
+        <p>
+          Từ năm 2024 tôi bắt tay xây <strong>Rowena Tattoo</strong> từ con số 0. Không có brand sẵn,
+          không có tệp khách sẵn. Tôi làm từ việc chạy quảng cáo, viết kịch bản chốt sale cho sale team,
+          dựng kênh TikTok, cho tới phân tích insight khách hàng từng vùng để điều hướng nội dung.
+        </p>
+        <div class="pull">
+          “Thương hiệu không nằm ở cái logo. Nó nằm ở việc một người lạ ở Kuala Lumpur
+          lướt thấy video và quyết định nhắn tin đặt lịch.”
+        </div>
+        <p>
+          Đến nay hệ thống đã có <strong>hơn 7 chi nhánh trong và ngoài nước</strong>, mở rộng sang
+          <strong>Malaysia</strong> và tiếp cận thị trường <strong>Singapore</strong>, với ngân sách
+          quảng cáo khoảng <strong>300 triệu/tháng</strong> cho toàn hệ thống và một team 10 người
+          do tôi trực tiếp điều hành, đào tạo.
+        </p>
+        <p>
+          Song song, tôi đưa <strong>AI vào vận hành thật</strong> — không phải để làm màu. Gemini,
+          Claude và các công cụ khác được gắn vào quy trình chốt đơn, kế toán, dựng video, chăm page,
+          trả lời comment, viết nội dung và làm SEO website.
+        </p>
+        <p>
+          Giờ tôi muốn mang bộ tư duy đó sang <strong>một ngành dịch vụ khác</strong>. Tattoo và
+          spa, nha khoa, thẩm mỹ, giáo dục hay F&amp;B đều giống nhau ở gốc: bán niềm tin trước,
+          bán dịch vụ sau. Nhưng tôi chưa có quyền khẳng định điều đó — cho tới khi làm thật ở
+          một ngành mới và thấy con số tự trả lời.
+        </p>
+        <p>
+          Vì vậy tôi tìm một vị trí mà kinh nghiệm xây hệ thống từ đầu này được dùng đúng chỗ:
+          nơi cần người vừa chạy được số, vừa dựng được quy trình và đào tạo được người.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="alt">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-num">02 — NĂNG LỰC</div>
+      <h2>Những đầu việc tôi trực tiếp chịu trách nhiệm kết quả</h2>
+      <p>Không phải danh sách kỹ năng trên CV — đây là việc tôi đã làm và có số liệu để đối chiếu.</p>
+    </div>
+    <div class="skill-grid">
+
+      <div class="skill rv">
+        <div class="skill-ico">◎</div>
+        <h3>Performance Marketing</h3>
+        <p>Vận hành khoảng 300 triệu ngân sách quảng cáo mỗi tháng cho toàn hệ thống chi nhánh. Tối ưu chi phí ads, chi phí lead, scale ngân sách mà vẫn giữ được giá lead.</p>
+        <ul><li>Meta Ads</li><li>TikTok Ads</li><li>Tối ưu CPL</li><li>Scale đa chi nhánh</li></ul>
+      </div>
+
+      <div class="skill rv">
+        <div class="skill-ico">◈</div>
+        <h3>Hệ thống chốt sale</h3>
+        <p>Xây kịch bản chốt sale cho sale team: câu mở đầu, xử lý từ chối, báo giá, chốt lịch hẹn. Chuẩn hoá để người mới vào vẫn chốt được đơn.</p>
+        <ul><li>Sales script</li><li>Xử lý từ chối</li><li>Tỷ lệ chuyển đổi</li><li>Training</li></ul>
+      </div>
+
+      <div class="skill rv">
+        <div class="skill-ico">▲</div>
+        <h3>Thị trường quốc tế</h3>
+        <p>Làm thị trường tattoo Malaysia và Singapore: chạy ads, xây kênh tiếp cận riêng, điều chỉnh nội dung và cách tiếp cận cho tệp khách bản địa.</p>
+        <ul><li>Malaysia</li><li>Singapore</li><li>Localize content</li><li>SEO đa ngôn ngữ</li></ul>
+      </div>
+
+      <div class="skill rv">
+        <div class="skill-ico">▶</div>
+        <h3>TikTok &amp; Content viral</h3>
+        <p>Phân tích nội dung viral, xây kênh TikTok từ đầu cho từng chi nhánh, định hướng format. Đào tạo team media: quay, dựng, viết hook, lên kịch bản.</p>
+        <ul><li>Xây kênh</li><li>Phân tích viral</li><li>Hook &amp; script</li><li>Đào tạo media</li></ul>
+      </div>
+
+      <div class="skill rv">
+        <div class="skill-ico">◆</div>
+        <h3>Điều hành &amp; đào tạo team</h3>
+        <p>Trực tiếp điều hành team 10 nhân sự gồm media, sale và content. Phân vai, đặt chỉ tiêu, đào tạo và theo dõi hiệu quả từng người.</p>
+        <ul><li>Team 10 người</li><li>Quy trình</li><li>KPI</li><li>Đào tạo nội bộ</li></ul>
+      </div>
+
+      <div class="skill rv">
+        <div class="skill-ico">⌘</div>
+        <h3>AI cho doanh nghiệp</h3>
+        <p>Đưa Gemini, Claude và các công cụ AI vào quy trình thật: hỗ trợ chốt đơn, kế toán, tự động dựng video, chăm page, trả lời comment, xây website &amp; SEO.</p>
+        <ul><li>Gemini</li><li>Claude</li><li>Auto video</li><li>AI SEO &amp; web</li></ul>
+      </div>
+
+      <div class="skill rv">
+        <div class="skill-ico">◇</div>
+        <h3>Insight &amp; định vị</h3>
+        <p>Phân tích insight khách hàng theo từng vùng, từ đó định hướng kênh và nội dung cho đúng tệp — khách Gò Vấp khác khách Hà Nội, khác khách Kuala Lumpur.</p>
+        <ul><li>Customer insight</li><li>Phân tệp theo vùng</li><li>Định vị brand</li></ul>
+      </div>
+
+      <div class="skill rv">
+        <div class="skill-ico">⬡</div>
+        <h3>Website &amp; SEO</h3>
+        <p>Dùng AI xây và vận hành hệ sinh thái website cho thương hiệu: cấu trúc nội dung, bài SEO theo bộ từ khoá, sitemap, index Google, tối ưu UX.</p>
+        <ul><li>SEO content</li><li>Technical SEO</li><li>Web build</li><li>Index Google</li></ul>
+      </div>
+
+      <div class="skill rv">
+        <div class="skill-ico">✦</div>
+        <h3>Brand building</h3>
+        <p>Xây thương hiệu từ con số 0: đặt định vị, giọng nói thương hiệu, bộ nhận diện nội dung, rồi mở rộng theo chi nhánh và theo thị trường.</p>
+        <ul><li>Rowena Tattoo</li><li>Độ Tattoo</li><li>Mở rộng chuỗi</li></ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-num">03 — HÀNH TRÌNH</div>
+      <h2>Từ giảng đường đến chuỗi tattoo xuyên biên giới</h2>
+    </div>
+    <div class="tl">
+      <div class="tl-item rv">
+        <div class="tl-year">2022</div>
+        <h3>Tốt nghiệp Kỹ thuật Máy tính — loại Giỏi</h3>
+        <p>Nền tảng kỹ thuật, tư duy hệ thống và khả năng làm việc với công cụ — thứ sau này trở thành lợi thế lớn nhất khi làm marketing và đưa AI vào vận hành.</p>
+      </div>
+      <div class="tl-item rv">
+        <div class="tl-year">2023</div>
+        <h3>Bước vào Marketing &amp; Truyền thông</h3>
+        <p>Chuyển hướng sang marketing, tập trung vào quảng cáo hiệu suất và nội dung video ngắn. Bắt đầu làm việc trong ngành tattoo tại TP.HCM.</p>
+      </div>
+      <div class="tl-item rv">
+        <div class="tl-year">2024</div>
+        <h3>Xây Rowena Tattoo từ con số 0</h3>
+        <p>Dựng toàn bộ hệ thống marketing cho thương hiệu: chạy ads, xây fanpage và kênh TikTok cho từng chi nhánh, viết kịch bản chốt sale, tuyển và đào tạo team. Thương hiệu mở rộng ra Gò Vấp, Thủ Đức, Hà Nội, Đắk Lắk, Bình Dương.</p>
+      </div>
+      <div class="tl-item rv">
+        <div class="tl-year">2025</div>
+        <h3>Mở rộng Malaysia &amp; Singapore</h3>
+        <p>Đưa thương hiệu ra thị trường quốc tế với chi nhánh tại Sungei Wang Plaza, Kuala Lumpur. Chạy ads cho thị trường Malaysia và Singapore, xây kênh tiếp cận riêng, làm nội dung và SEO cho tệp khách bản địa.</p>
+      </div>
+      <div class="tl-item rv">
+        <div class="tl-year">2025 — 2026</div>
+        <h3>Hệ thống hoá bằng AI</h3>
+        <p>Đưa AI vào vận hành toàn diện: hỗ trợ chốt đơn, kế toán, tự động dựng video, xây kênh, chăm page, trả lời comment, xây website và SEO.</p>
+      </div>
+      <div class="tl-item rv">
+        <div class="tl-year">09/2026</div>
+        <h3>Độ Tattoo khai trương — lặp lại công thức</h3>
+        <p>Xây và mở một thương hiệu hoàn toàn mới, tách hẳn khỏi Rowena, bằng đúng quy trình đã chạy hiệu quả trước đó. Sau hơn 3 tháng, Độ Tattoo đã có lượng khách và doanh thu ổn định, đồng thời mở rộng ra thị trường Nha Trang.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work" class="alt">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-num">04 — DỰ ÁN</div>
+      <h2>Những gì tôi đã xây</h2>
+    </div>
+
+    <div class="proj rv">
+      <div class="proj-mark">R</div>
+      <div>
+        <h3>Rowena Tattoo — hệ thống Việt Nam</h3>
+        <p>Chuỗi tiệm xăm nghệ thuật với chi nhánh tại Gò Vấp và Thủ Đức (TP.HCM), Hoàng Mai và Hà Đông (Hà Nội), Buôn Ma Thuột (Đắk Lắk), Thủ Dầu Một (Bình Dương). Tôi phụ trách toàn bộ marketing: ngân sách quảng cáo, nội dung, kênh TikTok và fanpage cho từng chi nhánh, kịch bản sale, đào tạo team, website và SEO.</p>
+        <div class="proj-links">
+          <a class="chip" href="https://rowenatattoo.com" target="_blank" rel="noopener">rowenatattoo.com ↗</a>
+          <a class="chip" href="https://xamhinh.vn" target="_blank" rel="noopener">xamhinh.vn ↗</a>
+          <a class="chip" href="https://www.facebook.com/p/Rowena-Tattoo-61556145616091/" target="_blank" rel="noopener">Fanpage chính ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj rv">
+      <div class="proj-mark">M</div>
+      <div>
+        <h3>Rowena Tattoo — Malaysia &amp; Singapore</h3>
+        <p>Mở rộng thương hiệu ra thị trường quốc tế với chi nhánh tại Sungei Wang Plaza, Kuala Lumpur. Xây fanpage và kênh tiếp cận riêng cho tệp khách bản địa, chạy ads cho thị trường Malaysia và Singapore, triển khai hệ thống bài SEO theo bộ từ khoá địa phương.</p>
+        <div class="proj-links">
+          <a class="chip" href="https://rowenatattoos.com" target="_blank" rel="noopener">rowenatattoos.com ↗</a>
+          <a class="chip" href="https://www.facebook.com/p/Rowena-Tattoo-Malaysia-61571167067824/" target="_blank" rel="noopener">Fanpage Malaysia ↗</a>
+          <a class="chip" href="https://www.instagram.com/rotattoo_my/" target="_blank" rel="noopener">Instagram MY ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj rv">
+      <div class="proj-mark">Đ</div>
+      <div>
+        <h3>Độ Tattoo</h3>
+        <p>Thương hiệu tattoo thứ hai, tách hẳn khỏi Rowena, mở cửa tháng 9/2026. Xây định vị và hệ thống kênh truyền thông từ con số 0 theo đúng công thức đã chạy hiệu quả trước đó: 2 fanpage và 3 kênh TikTok, mở rộng ra thị trường Nha Trang. Sau hơn 3 tháng đã có lượng khách và doanh thu ổn định.</p>
+        <div class="proj-links">
+          <a class="chip" href="https://www.facebook.com/profile.php?id=61594070798969" target="_blank" rel="noopener">Fanpage 01 ↗</a>
+          <a class="chip" href="https://www.facebook.com/profile.php?id=61595068660051" target="_blank" rel="noopener">Fanpage 02 ↗</a>
+          <a class="chip" href="https://www.tiktok.com/@designtattoo.lotus" target="_blank" rel="noopener">@designtattoo.lotus ↗</a>
+          <a class="chip" href="https://www.tiktok.com/@do.tattoo.nhatrang" target="_blank" rel="noopener">@do.tattoo.nhatrang ↗</a>
+          <a class="chip" href="https://www.tiktok.com/@lotus.dht" target="_blank" rel="noopener">@lotus.dht ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj rv">
+      <div class="proj-mark">W</div>
+      <div>
+        <h3>Hệ sinh thái website &amp; SEO</h3>
+        <p>Xây và vận hành nhiều website cho hệ thống: trang thương hiệu chính, trang đặt lịch, thư viện hình xăm. Nội dung SEO theo bộ từ khoá, sitemap, index Google — phần lớn được dựng với sự hỗ trợ của AI.</p>
+        <div class="proj-links">
+          <a class="chip" href="https://rowenatattoo.com" target="_blank" rel="noopener">rowenatattoo.com ↗</a>
+          <a class="chip" href="https://xamhinh.vn" target="_blank" rel="noopener">xamhinh.vn ↗</a>
+          <a class="chip" href="https://inkscloud.co" target="_blank" rel="noopener">inkscloud.co ↗</a>
+          <a class="chip" href="https://rowenatattoos.com" target="_blank" rel="noopener">rowenatattoos.com ↗</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROOF -->
+<section id="proof">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-num">05 — KIỂM CHỨNG</div>
+      <h2>Làm được một lần là may. Làm được lần hai mới là công thức.</h2>
+      <p>Độ Tattoo là bài kiểm tra cho chính cách làm của tôi: một thương hiệu tách hẳn khỏi Rowena, xây lại từ con số 0 bằng đúng quy trình đó — và nó chạy.</p>
+    </div>
+
+    <div class="rp-grid">
+      <div class="rp-card rv">
+        <div class="rp-tag">Lần thứ nhất</div>
+        <h3>Rowena Tattoo</h3>
+        <div class="rp-when">Bắt đầu 2024 · đang vận hành</div>
+        <ul class="rp-list">
+          <li>Xây từ con số 0, không brand sẵn, không tệp khách sẵn</li>
+          <li>Hơn 7 chi nhánh trong và ngoài nước</li>
+          <li>110K+ người theo dõi toàn hệ thống fanpage</li>
+          <li>300 triệu ngân sách quảng cáo mỗi tháng</li>
+          <li>Mở rộng sang Malaysia và Singapore</li>
+        </ul>
+      </div>
+
+      <div class="rp-arrow rv">
+        <i>→</i>
+        <span>Lặp lại</span>
+      </div>
+
+      <div class="rp-card now rv">
+        <div class="rp-tag">Lần thứ hai</div>
+        <h3>Độ Tattoo</h3>
+        <div class="rp-when">Mở cửa tháng 9/2026 · thương hiệu độc lập</div>
+        <ul class="rp-list">
+          <li>Tách hẳn khỏi Rowena: tên, định vị, kênh, tệp khách riêng</li>
+          <li>2 fanpage và 3 kênh TikTok xây mới hoàn toàn</li>
+          <li>Mở rộng ra thị trường Nha Trang</li>
+          <li>Có lượng khách và doanh thu ổn định sau hơn 3 tháng</li>
+          <li>Không dùng lại uy tín hay dữ liệu khách của Rowena</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="rp-foot rv">
+      <h4>Thứ chuyển giao được giữa hai thương hiệu không phải may mắn, mà là quy trình:</h4>
+      <div class="rp-chips">
+        <span>Cấu trúc campaign &amp; cách tối ưu CPL</span>
+        <span>Kịch bản chốt sale đã chuẩn hoá</span>
+        <span>Format content và cách xây kênh TikTok từ 0</span>
+        <span>Pipeline AI cho vận hành hằng ngày</span>
+        <span>Cách đọc insight và phân tệp theo vùng</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHANNELS -->
+<section id="channels" class="alt">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-num">06 — DẪN CHỨNG</div>
+      <h2>Toàn bộ kênh đang chạy</h2>
+      <p>21 kênh và website của 2 thương hiệu, trải trên Facebook, TikTok và Instagram. Tất cả đều đang hoạt động công khai — bấm vào để kiểm chứng trực tiếp.</p>
+    </div>
+
+    <div class="ch-grid">
+
+      <div class="ch rv">
+        <div class="ch-head"><span class="ch-dot"></span><h3>Fanpage Facebook — Rowena</h3></div>
+        <div class="ch-note">Hệ thống fanpage theo từng chi nhánh và từng thị trường</div>
+        <ul class="ch-list">
+          <li><a href="https://www.facebook.com/p/Rowena-Tattoo-61556145616091/" target="_blank" rel="noopener"><span>Rowena Tattoo (chính) ↗</span><span class="num">82K followers</span></a></li>
+          <li><a href="https://www.facebook.com/RowenaTattooshop/" target="_blank" rel="noopener"><span>Rowena Studio – Xăm hình nghệ thuật ↗</span><span class="num">11,5K</span></a></li>
+          <li><a href="https://www.facebook.com/p/Rowena-Tattoo-Malaysia-61571167067824/" target="_blank" rel="noopener"><span>Rowena Tattoo – Malaysia ↗</span><span class="num">8,5K</span></a></li>
+          <li><a href="https://www.facebook.com/rowenatattoo.daklak/" target="_blank" rel="noopener"><span>Rowena Tattoo – Đắk Lắk ↗</span><span class="num">4,9K</span></a></li>
+          <li><a href="https://www.facebook.com/p/Rowena-Tattoo-Kuala-Lumpur-61569137436015/" target="_blank" rel="noopener"><span>Rowena Tattoo – Kuala Lumpur ↗</span><span class="num">3,3K</span></a></li>
+          <li><a href="https://www.facebook.com/p/Rowena-Tattoo-H%C3%A0-N%E1%BB%99i-61559196307630/" target="_blank" rel="noopener"><span>Rowena Tattoo – Hà Nội ↗</span><span class="num">Hoàng Mai</span></a></li>
+        </ul>
+      </div>
+
+      <div class="ch rv">
+        <div class="ch-head"><span class="ch-dot"></span><h3>TikTok — Rowena</h3></div>
+        <div class="ch-note">Mỗi chi nhánh một kênh riêng, nội dung điều hướng theo tệp khách từng vùng</div>
+        <ul class="ch-list">
+          <li><a href="https://www.tiktok.com/@tattoostudio69" target="_blank" rel="noopener"><span>@tattoostudio69 ↗</span><span class="num">Gò Vấp</span></a></li>
+          <li><a href="https://www.tiktok.com/@rotattooart" target="_blank" rel="noopener"><span>@rotattooart ↗</span><span class="num">Thủ Đức</span></a></li>
+          <li><a href="https://www.tiktok.com/@rowena.tattoo.hn" target="_blank" rel="noopener"><span>@rowena.tattoo.hn ↗</span><span class="num">Hà Nội</span></a></li>
+          <li><a href="https://www.tiktok.com/@tiemxam47" target="_blank" rel="noopener"><span>@tiemxam47 ↗</span><span class="num">Đắk Lắk</span></a></li>
+        </ul>
+      </div>
+
+      <div class="ch rv">
+        <div class="ch-head"><span class="ch-dot"></span><h3>Instagram</h3></div>
+        <div class="ch-note">Kênh hình ảnh cho thị trường trong nước và Malaysia</div>
+        <ul class="ch-list">
+          <li><a href="https://www.instagram.com/rowena_tattoo/" target="_blank" rel="noopener"><span>@rowena_tattoo ↗</span><span class="num">Việt Nam</span></a></li>
+          <li><a href="https://www.instagram.com/rotattoo_my/" target="_blank" rel="noopener"><span>@rotattoo_my ↗</span><span class="num">Malaysia</span></a></li>
+        </ul>
+      </div>
+
+      <div class="ch rv">
+        <div class="ch-head"><span class="ch-dot"></span><h3>Website</h3></div>
+        <div class="ch-note">Hệ sinh thái web &amp; SEO do tôi xây dựng và vận hành</div>
+        <ul class="ch-list">
+          <li><a href="https://rowenatattoo.com" target="_blank" rel="noopener"><span>rowenatattoo.com ↗</span><span class="num">Trang chính</span></a></li>
+          <li><a href="https://xamhinh.vn" target="_blank" rel="noopener"><span>xamhinh.vn ↗</span><span class="num">Đặt lịch</span></a></li>
+          <li><a href="https://rowenatattoos.com" target="_blank" rel="noopener"><span>rowenatattoos.com ↗</span><span class="num">Malaysia</span></a></li>
+          <li><a href="https://inkscloud.co" target="_blank" rel="noopener"><span>inkscloud.co ↗</span><span class="num">Thư viện</span></a></li>
+        </ul>
+      </div>
+
+      <div class="ch span rv">
+        <div class="ch-head"><span class="ch-dot"></span><h3>Độ Tattoo — thương hiệu thứ hai</h3></div>
+        <div class="ch-note">Hệ thống kênh xây mới từ đầu: 2 fanpage và 3 kênh TikTok</div>
+        <ul class="ch-list">
+          <li><a href="https://www.facebook.com/profile.php?id=61594070798969" target="_blank" rel="noopener"><span>Fanpage 01 ↗</span><span class="num">Facebook</span></a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=61595068660051" target="_blank" rel="noopener"><span>Fanpage 02 ↗</span><span class="num">Facebook</span></a></li>
+          <li><a href="https://www.tiktok.com/@designtattoo.lotus" target="_blank" rel="noopener"><span>@designtattoo.lotus ↗</span><span class="num">TikTok</span></a></li>
+          <li><a href="https://www.tiktok.com/@do.tattoo.nhatrang" target="_blank" rel="noopener"><span>@do.tattoo.nhatrang ↗</span><span class="num">Nha Trang</span></a></li>
+          <li><a href="https://www.tiktok.com/@lotus.dht" target="_blank" rel="noopener"><span>@lotus.dht ↗</span><span class="num">TikTok</span></a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- AI -->
+<section>
+  <div class="wrap">
+    <div class="ai rv">
+      <div class="sec-num">07 — CÁCH TÔI LÀM VIỆC</div>
+      <h2>AI không thay người. AI làm phần việc lặp lại.</h2>
+      <p style="color:var(--mute);max-width:46em;margin-top:12px;font-size:15.5px">
+        Tôi không dùng AI để viết caption cho vui. Tôi gắn nó vào những khâu đang ngốn người và ngốn giờ
+        trong doanh nghiệp, để team tập trung vào phần cần con người: tư vấn khách và làm nghề.
+      </p>
+      <div class="ai-grid">
+        <div class="ai-item"><b>01</b><p>Hỗ trợ chốt đơn — phân loại lead, gợi ý kịch bản trả lời theo từng tình huống khách.</p></div>
+        <div class="ai-item"><b>02</b><p>Kế toán &amp; số liệu — tổng hợp doanh thu, chi phí quảng cáo theo từng chi nhánh.</p></div>
+        <div class="ai-item"><b>03</b><p>Tự động dựng video — pipeline sản xuất video ngắn cho nhiều kênh cùng lúc.</p></div>
+        <div class="ai-item"><b>04</b><p>Chăm page — trả lời comment, inbox, đăng nội dung theo lịch.</p></div>
+        <div class="ai-item"><b>05</b><p>Xây website &amp; SEO — cấu trúc site, viết bài theo bộ từ khoá, tối ưu index.</p></div>
+        <div class="ai-item"><b>06</b><p>Phân tích insight — đọc dữ liệu kênh, tìm format viral, định hướng nội dung theo vùng.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-in">
+    <div>© 2026 Phan Anh Tuấn · Marketing &amp; Brand Builder · TP.HCM</div>
+    <div><a href="https://zalo.me/0868268142" target="_blank" rel="noopener" class="foot-zalo">Zalo 0868 268 142 ↗</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nav = document.getElementById('nav');
+  var onScroll = function(){
+    if (window.scrollY > 20) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+  };
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  var items = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e, i){
+        if (e.isIntersecting){
+          var el = e.target;
+          setTimeout(function(){ el.classList.add('in'); }, (i % 6) * 60);
+          io.unobserve(el);
+        }
+      });
+    }, {threshold:0.08, rootMargin:'0px 0px -30px 0px'});
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
